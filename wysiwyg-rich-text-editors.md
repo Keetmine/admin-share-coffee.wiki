@@ -1,3 +1,4 @@
+https://github.com/JefMari/awesome-wysiwyg
 https://github.com/nikgraf/awesome-draft-js  
 
 https://github.com/sstur/react-rte/  
