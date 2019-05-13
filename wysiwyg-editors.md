@@ -7,7 +7,7 @@ https://github.com/jpuri/react-draft-wysiwyg
 https://github.com/globocom/megadraft  
 https://github.com/brijeshb42/medium-draft  
 
-https://editorjs.io/  
+https://editorjs.io/  (js, no read-only)
 
 frameworks:  
 https://draftjs.org/  
